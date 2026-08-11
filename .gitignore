@@ -1,0 +1,32 @@
+# ============ Python / Backend ============
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+*.log
+.pytest_cache/
+server.pid
+server.err.log
+server.log
+
+# Model: file .keras tidak dipakai server; .h5 WAJIB ikut ter-upload
+*.keras
+
+# Backup model di root (tidak dipakai backend) - repo cukup pakai
+# backend/models/Deteksi_Katarak_MobileNetV2_CLAHE.h5
+/Deteksi_Katarak_MobileNetV2_CLAHE (2).h5
+
+# ============ Flutter / Frontend ============
+.dart_tool/
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+
+# ============ Sistem & OS ============
+.DS_Store
+Thumbs.db

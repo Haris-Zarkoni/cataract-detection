@@ -1,0 +1,12 @@
+# Konfigurasi deploy Render.com (opsional - render.yaml)
+# Dokumen: https://render.com/docs/blueprint-spec
+# Bisa langsung deploy dengan "Blueprints" jika repo dipush ke GitHub.
+services:
+  - type: web
+    name: cataract-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /

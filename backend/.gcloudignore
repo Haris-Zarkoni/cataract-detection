@@ -1,0 +1,8 @@
+# Sama seperti .dockerignore - file ini dipakai gcloud deploy dari source
+.git/
+venv/
+__pycache__/
+*.pyc
+*.keras
+.env
+build/

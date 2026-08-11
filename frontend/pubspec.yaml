@@ -1,0 +1,27 @@
+name: cataract_detection
+description: "Aplikasi Deteksi Katarak dengan MobileNetV2 + CLAHE"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.1.0
+  image_picker: ^1.0.4
+  google_fonts: ^5.1.0
+  flutter_animate: ^4.3.0
+  dotted_border: ^2.1.0
+  percent_indicator: ^4.2.3
+  path: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true

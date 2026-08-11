@@ -1,0 +1,3 @@
+# Render.com start command (Procfile)
+# Render menginjek port dinamis via variabel lingkungan $PORT.
+web: uvicorn app:app --host 0.0.0.0 --port $PORT

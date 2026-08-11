@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Model: file .keras tidak dipakai server; .h5 WAJIB ikut ter-upload
+*.keras
+
+# Log & cache
+*.log
+.cache/
+.pytest_cache/
