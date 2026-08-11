@@ -1,0 +1,14 @@
+.git/
+frontend/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.keras
+.env
+*.log
+server.pid
+*.ipynb
+*.csv
+labels.txt
+DESIGN_DOCUMENT.md
